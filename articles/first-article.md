@@ -1,6 +1,6 @@
 ---
-title: 【参加レポ】freee × Sansan QA×AI 現場最前線
-emoji: 🤖
+title: "【参加レポ】freee × Sansan QA×AI 現場最前線"
+emoji: "🤖"
 type: tech
 topics:
   - AI
