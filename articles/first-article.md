@@ -1,4 +1,11 @@
-# （参加レポ＆備忘録）【freee × Sansan】QA×AI 現場最前線 〜AI活用のリアルとQAのこれから〜
+---
+title: "【参加レポ】freee × Sansan QA×AI 現場最前線"
+emoji: "🤖"
+type: "tech"
+topics: ["AI", "QA", "テスト自動化"]
+published: false
+---
+
 （備忘録のため随時更新予定）
 
 開催概要
