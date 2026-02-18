@@ -1,8 +1,11 @@
 ---
-title: "【参加レポ】freee × Sansan QA×AI 現場最前線"
-emoji: "🤖"
-type: "tech"
-topics: ["AI", "QA", "テスト自動化"]
+title: 【参加レポ】freee × Sansan QA×AI 現場最前線
+emoji: 🤖
+type: tech
+topics:
+  - AI
+  - QA
+  - テスト自動化
 published: false
 ---
 
